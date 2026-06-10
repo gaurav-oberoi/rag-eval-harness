@@ -1,0 +1,10 @@
+[project]
+name = "rag-eval-harness"
+version = "1.0.0"
+description = "Evaluate RAG quality with RAGAS metrics on local models"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+filterwarnings = ["ignore::DeprecationWarning"]

@@ -1,0 +1,34 @@
+[
+  {
+    "user_input": "How much does the Nimbus Pro plan cost?",
+    "response": "The Nimbus Pro plan costs $9 per member per month and includes unlimited projects.",
+    "retrieved_contexts": [
+      "Nimbus pricing: Free is up to 3 members. Pro is $9 per member per month with unlimited projects and 1 year of history. Enterprise is custom pricing."
+    ],
+    "reference": "Nimbus Pro costs $9 per member per month."
+  },
+  {
+    "user_input": "How does Nimbus encrypt data at rest?",
+    "response": "Nimbus encrypts data at rest using AES-256.",
+    "retrieved_contexts": [
+      "Nimbus encrypts all data in transit with TLS 1.3 and at rest with AES-256. It is SOC 2 Type II certified."
+    ],
+    "reference": "Data at rest is encrypted with AES-256."
+  },
+  {
+    "user_input": "Does Nimbus offer phone support?",
+    "response": "Yes, Nimbus provides 24/7 phone support on every plan, including Free.",
+    "retrieved_contexts": [
+      "Nimbus support: Free and Pro get email support. Enterprise gets a private Slack channel. There is no phone support on any plan."
+    ],
+    "reference": "No, Nimbus does not offer phone support on any plan."
+  },
+  {
+    "user_input": "What is the Enterprise plan's support response time?",
+    "response": "Enterprise customers get priority support with a 1-hour response target.",
+    "retrieved_contexts": [
+      "Free and Pro customers get email support with a 24-hour response target. Enterprise customers get priority support with a 1-hour response target and a private Slack channel."
+    ],
+    "reference": "Enterprise has a 1-hour priority support response target."
+  }
+]
